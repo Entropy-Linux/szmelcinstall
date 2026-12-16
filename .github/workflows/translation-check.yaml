@@ -1,15 +1,7 @@
 name: Translation validation
+# gh-nightly-ci: CI runs only by dispatch; a local daily timer starts it when the default branch moved.
 on:
-    push:
-        paths:
-            - 'archinstall/**/*.py'
-            - 'archinstall/locales/**'
-            - '.github/workflows/translation-check.yaml'
-    pull_request:
-        paths:
-            - 'archinstall/**/*.py'
-            - 'archinstall/locales/**'
-            - '.github/workflows/translation-check.yaml'
+  workflow_dispatch:
 permissions: {}
 jobs:
     translations:
